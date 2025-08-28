@@ -1,0 +1,40 @@
+name: project5
+description: "A new Flutter project."
+publish_to: 'none' # لمنع النشر على pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/images/Image Banner 2.png
+    - assets/images/images/Image Banner 3.png
+    - assets/images/images/product 1 image.png
+    - assets/images/images/Image Popular Product 1.png
+    - assets/images/images/Image Popular Product 2.png
+    - assets/images/images/Image Popular Product 3.png
+    - assets/images/icons/icons/icons/Gift Icon.svg
+    - assets/images/icons/icons/icons/Cart Icon.svg
+    - assets/images/icons/icons/icons/Flash Icon.svg
+    - assets/images/icons/icons/icons/Game Icon.svg
+    - assets/images/icons/icons/icons/Chat bubble Icon.svg
+    - assets/images/icons/icons/icons/Discover.svg
+    - assets/images/icons/icons/icons/Shop Icon.svg
+    - assets/images/icons/icons/icons/Bill Icon.svg
+    - assets/images/icons/icons/icons/Heart Icon.svg
+    - assets/images/icons/icons/icons/User.svg
